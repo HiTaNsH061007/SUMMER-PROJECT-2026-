@@ -44,3 +44,7 @@ Below is the structured schema tracking the metadata, data types, and logical de
 | `Business_Persona` | `object` | Strategic Label | Decoded text profile mapping clusters to target customer groups. |
 | `Churn_Risk_Probability`| `float64` | Continuous Score | Output indicating the computed probability of customer churn. |
 | `Total Flights` | `float64` | Continuous Feature | Historical baseline count tracking total flights across the observation period. |
+
+
+
+
