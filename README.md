@@ -234,4 +234,3 @@ The dashboard will open in your browser at `http://localhost:8501`.
 
 ---
 
-*Built on statistical rigor, not on buzzwords.*
